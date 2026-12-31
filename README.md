@@ -1,4 +1,4 @@
-# StarTerminal.js
+# StarTerminal.js (PREPARE FOR v2.0)
 
 <img src="preview/icon.png" height="120px">
 <small>The current logo</small>
